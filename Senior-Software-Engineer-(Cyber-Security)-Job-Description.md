@@ -43,3 +43,5 @@ SQL database interfacing/design
 Formal software configuration management
 
 The successful candidate will be subject to security clearance in order to undertake related work in accordance with business needs
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
