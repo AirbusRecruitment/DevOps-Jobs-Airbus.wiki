@@ -44,3 +44,5 @@ Ability to custom back-end solutions and applications built on top of the core p
 Ability to design efficient and robust ETL workflows,
 Curiosity & team player attitude, keen to be developed and develop others,
 Advanced level of English, French would be a plus.
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
