@@ -47,3 +47,5 @@ Passion for emerging technology and excited at the prospect of building upon you
 Strong analytical problem solving ability,
 Unwavering commitment to operational security and best practices,
 Advanced level of English, French would be a plus.
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
