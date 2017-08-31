@@ -28,3 +28,5 @@ Knowledge of cryptographic techniques and their application in products/systems
 Experience of formal software configuration management
 
 This position will require a security clearance or will require being eligible for clearance by the recognised authorities.
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
