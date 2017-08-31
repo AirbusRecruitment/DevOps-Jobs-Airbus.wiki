@@ -37,3 +37,5 @@ Is able to make is ideas heard. Take risks based decision
 Is keen to be developed and develop others
 Strong work ethic, initiative, and attention to detail
 Advanced level of English, French would be appreciated
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
